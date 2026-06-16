@@ -1,0 +1,108 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "_meta": {
+    "name": "Maison de Marée Design Tokens",
+    "version": "1.0.0",
+    "description": "메종드마레 디자인 시스템의 기계 판독용 토큰. 사람이 읽는 원본은 tokens.css, 설명은 DESIGN_GUIDELINES.md.",
+    "note": "값을 바꿀 때는 tokens.css 와 함께 동기화하세요."
+  },
+  "color": {
+    "ink":        { "value": "#14242B", "comment": "본문/제목, 심해 잉크" },
+    "ink-soft":   { "value": "#3A4A50" },
+    "muted":      { "value": "#566669", "comment": "보조 텍스트 — sand 위 WCAG AA" },
+    "faint":      { "value": "#5F6C70", "comment": "3차 텍스트 / placeholder — 전 배경 WCAG AA" },
+    "paper":      { "value": "#FFFFFF", "comment": "카드 표면" },
+    "sand":       { "value": "#F7F4EE", "comment": "페이지 배경, 따뜻한 아이보리" },
+    "sand-deep":  { "value": "#EFEAE0" },
+    "line":       { "value": "#E6E0D6", "comment": "헤어라인 보더" },
+    "line-soft":  { "value": "#F0EBE1" },
+    "abyss":      { "value": "#0C1E25", "comment": "어두운 섹션" },
+    "abyss-2":    { "value": "#0A2A33" },
+    "on-dark":        { "value": "#EDE7DB" },
+    "on-dark-muted":  { "value": "#93A6AB" },
+    "sea":        { "value": "#1F5E6B", "comment": "오션 액센트 / 링크 / 활성" },
+    "sea-deep":   { "value": "#16434C" },
+    "foam":       { "value": "#8FB7BE" },
+    "coral":      { "value": "#D98060", "comment": "따뜻한 단일 액센트 / 좋아요" },
+    "coral-deep": { "value": "#C26A4C" },
+    "gold":       { "value": "#B8956A", "comment": "1위 랭크 메탈릭" },
+    "ray":        { "value": "#DCF1F2", "comment": "빛줄기 / 하이라이트 (수면광)" },
+    "scrim":      { "value": "#061218", "comment": "모달 오버레이 스크림" }
+  },
+  "font": {
+    "display":  { "value": "'Cormorant Garamond', 'Noto Serif KR', Georgia, 'Times New Roman', serif" },
+    "sans":     { "value": "'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif" },
+    "serif-kr": { "value": "'Noto Serif KR', 'Cormorant Garamond', serif" }
+  },
+  "fontSize": {
+    "masthead": { "value": "clamp(2.6rem, 7vw, 5.25rem)" },
+    "display":  { "value": "clamp(2rem, 4.4vw, 3.4rem)" },
+    "h1":       { "value": "clamp(1.6rem, 3vw, 2.4rem)" },
+    "h2":       { "value": "clamp(1.3rem, 2.2vw, 1.7rem)" },
+    "h3":       { "value": "1.15rem" },
+    "lg":       { "value": "1.0625rem" },
+    "body":     { "value": "0.9375rem" },
+    "sm":       { "value": "0.8125rem" },
+    "caption":  { "value": "0.75rem" },
+    "micro":    { "value": "0.6875rem" }
+  },
+  "fontWeight": {
+    "light":   { "value": 300 },
+    "regular": { "value": 400 },
+    "medium":  { "value": 500 },
+    "semi":    { "value": 600 }
+  },
+  "letterSpacing": {
+    "mega":  { "value": "0.42em", "comment": "마스트헤드" },
+    "wide":  { "value": "0.26em", "comment": "라벨 / 카테고리" },
+    "base":  { "value": "0.08em" },
+    "tight": { "value": "-0.01em" }
+  },
+  "lineHeight": {
+    "tight": { "value": 1.08 },
+    "snug":  { "value": 1.28 },
+    "body":  { "value": 1.65 }
+  },
+  "space": {
+    "1": { "value": "4px" },
+    "2": { "value": "8px" },
+    "3": { "value": "12px" },
+    "4": { "value": "16px" },
+    "5": { "value": "24px" },
+    "6": { "value": "32px" },
+    "7": { "value": "48px" },
+    "8": { "value": "64px" },
+    "9": { "value": "96px" },
+    "10": { "value": "128px" }
+  },
+  "layout": {
+    "container":        { "value": "1320px" },
+    "container-narrow": { "value": "920px" },
+    "gutter":           { "value": "clamp(20px, 4vw, 56px)" },
+    "topbar-h":         { "value": "64px", "comment": "상단바 높이 — catbar sticky 오프셋과 공유" }
+  },
+  "radius": {
+    "sm":   { "value": "2px" },
+    "md":   { "value": "4px" },
+    "lg":   { "value": "8px" },
+    "pill": { "value": "999px" }
+  },
+  "shadow": {
+    "sm": { "value": "0 1px 2px rgba(20, 36, 43, 0.06)" },
+    "md": { "value": "0 8px 24px rgba(20, 36, 43, 0.10)" },
+    "lg": { "value": "0 24px 60px rgba(12, 30, 37, 0.22)" }
+  },
+  "motion": {
+    "ease":     { "value": "cubic-bezier(0.22, 1, 0.36, 1)" },
+    "ease-out": { "value": "cubic-bezier(0.16, 1, 0.3, 1)" },
+    "dur-fast": { "value": "160ms" },
+    "dur-base": { "value": "280ms" },
+    "dur-slow": { "value": "560ms" }
+  },
+  "zIndex": {
+    "header":  { "value": 100 },
+    "overlay": { "value": 900 },
+    "modal":   { "value": 1000 },
+    "toast":   { "value": 1100 }
+  }
+}

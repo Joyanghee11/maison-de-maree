@@ -1,0 +1,154 @@
+/* =============================================================================
+   MAISON DE MARÉE — Design Tokens
+   메종드마레 디자인 시스템의 단일 소스(Single Source of Truth)
+   -----------------------------------------------------------------------------
+   이 파일은 디자인 표준의 "코드 원본"입니다.
+   목업(index.html)과 스타일가이드(styleguide.html)는 모두 이 파일을 import 하여
+   색·타이포·간격의 통일성을 강제합니다. 값 변경은 반드시 이 파일에서 하세요.
+   사람이 읽는 설명은 ./DESIGN_GUIDELINES.md, 기계용 사본은 ./design-tokens.json.
+   ========================================================================== */
+
+:root {
+  /* ---------------------------------------------------------------------------
+     COLOR — "깊은 바다 잉크 + 따뜻한 종이" 의 정적인 럭셔리 팔레트
+     쿨톤 오션(구조)과 웜톤 코랄(생동)의 절제된 긴장을 사용한다.
+  --------------------------------------------------------------------------- */
+  /* Ink — 본문/제목, 심해의 잉크 */
+  --mdm-ink:        #14242B;
+  --mdm-ink-soft:   #3A4A50;
+  --mdm-muted:      #566669;  /* 보조 텍스트 — sand 위 WCAG AA(≥4.5:1) */
+  --mdm-faint:      #5F6C70;  /* 3차 텍스트 / placeholder — 전 배경 AA(≥4.5:1) */
+
+  /* Paper — 표면, 잡지 종이의 따뜻한 아이보리 */
+  --mdm-paper:      #FFFFFF;
+  --mdm-sand:       #F7F4EE;  /* 페이지 배경 */
+  --mdm-sand-deep:  #EFEAE0;
+  --mdm-line:       #E6E0D6;  /* 헤어라인 보더 */
+  --mdm-line-soft:  #F0EBE1;
+
+  /* Abyss — 어두운 섹션(헤더 히어로, 푸터) */
+  --mdm-abyss:      #0C1E25;
+  --mdm-abyss-2:    #0A2A33;
+  --mdm-on-dark:        #EDE7DB;  /* 어두운 면 위 텍스트 */
+  --mdm-on-dark-muted:  #93A6AB;
+
+  /* Sea — 오션 액센트 (링크, 활성 구조) */
+  --mdm-sea:        #1F5E6B;
+  --mdm-sea-deep:   #16434C;
+  --mdm-foam:       #8FB7BE;  /* 옅은 오션 틴트 */
+
+  /* Coral — 따뜻한 단일 액센트 (좋아요/하트, 강조) — 아껴 쓴다 */
+  --mdm-coral:      #D98060;
+  --mdm-coral-deep: #C26A4C;
+
+  /* Gold — 1위 랭크의 절제된 메탈릭 */
+  --mdm-gold:       #B8956A;
+
+  /* Light & Scrim — 수면광/오버레이 (생성 그래픽이 아닌 UI 연출용) */
+  --mdm-ray:        #DCF1F2;  /* 빛줄기·하이라이트 (수면광) */
+  --mdm-scrim:      #061218;  /* 모달 오버레이 스크림 */
+
+  /* Semantic aliases */
+  --mdm-bg:           var(--mdm-sand);
+  --mdm-surface:      var(--mdm-paper);
+  --mdm-text:         var(--mdm-ink);
+  --mdm-text-2:       var(--mdm-muted);
+  --mdm-border:       var(--mdm-line);
+  --mdm-link:         var(--mdm-sea);
+  --mdm-accent:       var(--mdm-coral);
+  --mdm-focus-ring:   var(--mdm-sea);
+
+  /* ---------------------------------------------------------------------------
+     TYPOGRAPHY
+     - Display: 패션 세리프(Cormorant). 마스트헤드/대형 제목/숫자.
+     - Sans:    Pretendard. 한국어 UI/본문/캡션.
+     - Serif KR: Noto Serif KR. 한국어 에디토리얼 제목.
+  --------------------------------------------------------------------------- */
+  --mdm-font-display: 'Cormorant Garamond', 'Noto Serif KR', Georgia, 'Times New Roman', serif;
+  --mdm-font-sans:    'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo',
+                      'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  --mdm-font-serif-kr:'Noto Serif KR', 'Cormorant Garamond', serif;
+
+  /* Fluid type scale (clamp: min / 선호 / max) */
+  --mdm-text-masthead: clamp(2.6rem, 7vw, 5.25rem);
+  --mdm-text-display:  clamp(2rem, 4.4vw, 3.4rem);
+  --mdm-text-h1:       clamp(1.6rem, 3vw, 2.4rem);
+  --mdm-text-h2:       clamp(1.3rem, 2.2vw, 1.7rem);
+  --mdm-text-h3:       1.15rem;
+  --mdm-text-lg:       1.0625rem;
+  --mdm-text-body:     0.9375rem;
+  --mdm-text-sm:       0.8125rem;
+  --mdm-text-caption:  0.75rem;
+  --mdm-text-micro:    0.6875rem;
+
+  /* Weights */
+  --mdm-w-light:   300;
+  --mdm-w-regular: 400;
+  --mdm-w-medium:  500;
+  --mdm-w-semi:    600;
+
+  /* Letter-spacing — 패션지의 넓은 트래킹 */
+  --mdm-track-mega:  0.42em;  /* 마스트헤드 */
+  --mdm-track-wide:  0.26em;  /* 라벨/카테고리/에이브로우 */
+  --mdm-track:       0.08em;
+  --mdm-track-tight: -0.01em; /* 큰 세리프 제목 */
+
+  /* Line-height */
+  --mdm-leading-tight: 1.08;
+  --mdm-leading-snug:  1.28;
+  --mdm-leading-body:  1.65;
+
+  /* ---------------------------------------------------------------------------
+     SPACING — 4px 기반 스케일
+  --------------------------------------------------------------------------- */
+  --mdm-space-1:  4px;
+  --mdm-space-2:  8px;
+  --mdm-space-3:  12px;
+  --mdm-space-4:  16px;
+  --mdm-space-5:  24px;
+  --mdm-space-6:  32px;
+  --mdm-space-7:  48px;
+  --mdm-space-8:  64px;
+  --mdm-space-9:  96px;
+  --mdm-space-10: 128px;
+
+  /* ---------------------------------------------------------------------------
+     LAYOUT
+  --------------------------------------------------------------------------- */
+  --mdm-container: 1320px;
+  --mdm-container-narrow: 920px;
+  --mdm-gutter: clamp(20px, 4vw, 56px);
+  --mdm-topbar-h: 64px;          /* 상단바 콘텐츠 높이 — catbar sticky 오프셋과 공유 */
+
+  /* ---------------------------------------------------------------------------
+     RADIUS — 패션 = 거의 직각, 최소한의 둥글기
+  --------------------------------------------------------------------------- */
+  --mdm-radius-sm: 2px;
+  --mdm-radius-md: 4px;
+  --mdm-radius-lg: 8px;
+  --mdm-radius-pill: 999px;
+
+  /* ---------------------------------------------------------------------------
+     SHADOW — 낮고 부드럽게
+  --------------------------------------------------------------------------- */
+  --mdm-shadow-sm: 0 1px 2px rgba(20, 36, 43, 0.06);
+  --mdm-shadow-md: 0 8px 24px rgba(20, 36, 43, 0.10);
+  --mdm-shadow-lg: 0 24px 60px rgba(12, 30, 37, 0.22);
+
+  /* ---------------------------------------------------------------------------
+     MOTION
+  --------------------------------------------------------------------------- */
+  --mdm-ease:      cubic-bezier(0.22, 1, 0.36, 1);
+  --mdm-ease-out:  cubic-bezier(0.16, 1, 0.3, 1);
+  --mdm-dur-fast:  160ms;
+  --mdm-dur-base:  280ms;
+  --mdm-dur-slow:  560ms;
+
+  /* ---------------------------------------------------------------------------
+     Z-INDEX
+  --------------------------------------------------------------------------- */
+  --mdm-z-header:  100;
+  --mdm-z-overlay: 900;
+  --mdm-z-modal:   1000;
+  --mdm-z-toast:   1100;
+}

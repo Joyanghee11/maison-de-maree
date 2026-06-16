@@ -1,0 +1,218 @@
+/* =============================================================================
+   MAISON DE MARÉE — Mock Data
+   다이빙·수중 주제의 테스트 피드. 실제 서비스 연동 시 이 구조를 그대로 사용하고
+   `image` 필드에 실제 사진 URL을 넣으면 SVG 아트를 대체한다.
+   ========================================================================== */
+
+/* 카테고리 — 디자인 표준의 분류 (전체는 필터용) */
+const MDM_CATEGORIES = [
+  { key: 'all',      ko: '전체',        en: 'All' },
+  { key: 'portrait', ko: '인물',        en: 'Portrait' },
+  { key: 'wide',     ko: '와이드 앵글',  en: 'Wide Angle' },
+  { key: 'marine',   ko: '수중생태',     en: 'Marine Life' },
+  { key: 'macro',    ko: '매크로',       en: 'Macro' },
+  { key: 'etc',      ko: '기타',        en: 'Etc' },
+];
+
+/* 관리자 설정: 랭킹 집계 기간 (이 기간 내 좋아요로 1~3위 산출) */
+const MDM_RANKING_PERIOD = {
+  label: '이주의 작품 · Tide of the Week',
+  start: '2026-06-01',
+  end:   '2026-06-30',
+  note:  '관리자 설정 기간',
+};
+
+/*
+  feed: {
+    id, title, titleEn, category, photographer, handle, location, date(ISO),
+    caption, likes(누적), periodLikes(기간 내 좋아요 — 랭킹 산출용),
+    liked(기본 false), comments[], scene(아트), ratio('portrait'|'square'|'wide'),
+    image(있으면 실제 사진 우선)
+  }
+*/
+const MDM_FEEDS = [
+  {
+    id: 'f01',
+    title: '수면의 마지막 빛',
+    titleEn: 'Where Light Ends',
+    category: 'wide',
+    photographer: '서유나', handle: '@yuna.subsea',
+    location: '제주 문섬', date: '2026-06-14T08:20:00',
+    caption: '수심 18m. 빛이 닿는 마지막 층에서, 푸름은 검정에 가까워진다. 숨을 멈추고 기다린 3분.',
+    likes: 1284, periodLikes: 1190, liked: false,
+    scene: 'rays', ratio: 'portrait',
+    comments: [
+      { user: '@deep.kim', text: '빛의 결이 정말 회화 같아요.', date: '2026-06-14T10:02:00' },
+      { user: '@marin.l', text: 'The blue gradient here is unreal.', date: '2026-06-14T12:40:00' },
+    ],
+  },
+  {
+    id: 'f02',
+    title: '고래의 항로',
+    titleEn: 'Passage of the Whale',
+    category: 'marine',
+    photographer: 'Marin Lavoie', handle: '@marin.l',
+    location: '통가 바바우', date: '2026-06-13T15:10:00',
+    caption: '혹등고래 모자가 천천히 지나갔다. 거대함 앞에서 카메라는 한없이 작아진다.',
+    likes: 2031, periodLikes: 1980, liked: false,
+    scene: 'whale', ratio: 'wide',
+    comments: [
+      { user: '@oceanic.seo', text: '스케일이 압도적이네요. 보존이 시급합니다.', date: '2026-06-13T18:22:00' },
+    ],
+  },
+  {
+    id: 'f03',
+    title: '바다거북, 오후의 산책',
+    titleEn: 'Afternoon Drift',
+    category: 'marine',
+    photographer: '박해진', handle: '@haejin.dive',
+    location: '시파단', date: '2026-06-12T13:00:00',
+    caption: '초록바다거북은 카메라를 신경 쓰지 않았다. 그저 같은 물살을 함께 탔을 뿐.',
+    likes: 1762, periodLikes: 1705, liked: false,
+    scene: 'turtle', ratio: 'square',
+    comments: [
+      { user: '@yuna.subsea', text: '눈빛이 너무 평화로워요 🐢', date: '2026-06-12T14:11:00' },
+      { user: '@coral.note', text: '시파단 다시 가고 싶다…', date: '2026-06-12T20:30:00' },
+    ],
+  },
+  {
+    id: 'f04',
+    title: '여명의 다이버',
+    titleEn: 'Diver at Dawn',
+    category: 'portrait',
+    photographer: 'Elena Strand', handle: '@elena.s',
+    location: '세노테 도스오호스', date: '2026-06-11T06:40:00',
+    caption: '동굴의 입구, 단 하나의 빛기둥. 그 안으로 들어서는 실루엣을 기다렸다.',
+    likes: 1498, periodLikes: 1460, liked: false,
+    scene: 'diver', ratio: 'portrait',
+    comments: [
+      { user: '@haejin.dive', text: '구도가 완벽합니다.', date: '2026-06-11T09:00:00' },
+    ],
+  },
+  {
+    id: 'f05',
+    title: '만타의 식사',
+    titleEn: 'Manta Ballet',
+    category: 'wide',
+    photographer: '서유나', handle: '@yuna.subsea',
+    location: '몰디브 하니파루', date: '2026-06-10T16:30:00',
+    caption: '플랑크톤을 따라 만타 일곱 마리가 원을 그렸다. 발레, 라고밖에 부를 수 없는 움직임.',
+    likes: 1655, periodLikes: 1600, liked: false,
+    scene: 'manta', ratio: 'wide',
+    comments: [],
+  },
+  {
+    id: 'f06',
+    title: '갯민숭달팽이의 정원',
+    titleEn: "Nudibranch's Garden",
+    category: 'macro',
+    photographer: '정민서', handle: '@minseo.macro',
+    location: '필리핀 아닐라오', date: '2026-06-09T11:15:00',
+    caption: '2cm 남짓. 한 손가락보다 작은 생명이 가진 색의 사치. 매크로는 인내의 장르다.',
+    likes: 1320, periodLikes: 1290, liked: false,
+    scene: 'macro', ratio: 'square',
+    comments: [
+      { user: '@elena.s', text: 'These colours! Incredible patience.', date: '2026-06-09T13:45:00' },
+    ],
+  },
+  {
+    id: 'f07',
+    title: '해파리의 시간',
+    titleEn: 'Hour of the Jelly',
+    category: 'marine',
+    photographer: 'Marin Lavoie', handle: '@marin.l',
+    location: '팔라우 젤리피시 레이크', date: '2026-06-08T10:00:00',
+    caption: '독을 잃어버린 호수의 해파리들. 빛을 향해 떠오르는 수백만의 박동.',
+    likes: 1410, periodLikes: 1360, liked: false,
+    scene: 'jelly', ratio: 'portrait',
+    comments: [],
+  },
+  {
+    id: 'f08',
+    title: '정어리 떼, 은빛 소용돌이',
+    titleEn: 'Silver Vortex',
+    category: 'wide',
+    photographer: '박해진', handle: '@haejin.dive',
+    location: '모알보알', date: '2026-06-07T09:30:00',
+    caption: '수백만 마리가 하나의 생명처럼 회전한다. 그 중심에 들어서면 소리마저 은빛이 된다.',
+    likes: 1890, periodLikes: 1820, liked: false,
+    scene: 'fish', ratio: 'wide',
+    comments: [
+      { user: '@minseo.macro', text: '한가운데서 본 적 있는데 정말 비현실적이죠.', date: '2026-06-07T12:00:00' },
+    ],
+  },
+  {
+    id: 'f09',
+    title: '연산호의 절벽',
+    titleEn: 'Soft Coral Wall',
+    category: 'marine',
+    photographer: '서유나', handle: '@yuna.subsea',
+    location: '라자암팟', date: '2026-06-06T14:20:00',
+    caption: '지구상 가장 다양한 산호의 벽. 손대지 않아야 영원할 색.',
+    likes: 1240, periodLikes: 1180, liked: false,
+    scene: 'coral', ratio: 'portrait',
+    comments: [],
+  },
+  {
+    id: 'f10',
+    title: '켈프 숲의 침묵',
+    titleEn: 'Cathedral of Kelp',
+    category: 'wide',
+    photographer: 'Elena Strand', handle: '@elena.s',
+    location: '캘리포니아 몬터레이', date: '2026-06-05T08:00:00',
+    caption: '해초가 수면까지 자라 만든 성당. 빛은 스테인드글라스처럼 부서진다.',
+    likes: 1102, periodLikes: 1060, liked: false,
+    scene: 'kelp', ratio: 'portrait',
+    comments: [],
+  },
+  {
+    id: 'f11',
+    title: '동굴의 입구',
+    titleEn: 'Threshold',
+    category: 'etc',
+    photographer: '정민서', handle: '@minseo.macro',
+    location: '멕시코 세노테', date: '2026-06-04T07:10:00',
+    caption: '담수와 해수가 만나 흔들리는 경계(할로클라인). 시야가 기름처럼 일렁였다.',
+    likes: 980, periodLikes: 940, liked: false,
+    scene: 'cave', ratio: 'square',
+    comments: [],
+  },
+  {
+    id: 'f12',
+    title: '숨, 그리고 상승',
+    titleEn: 'Breath & Ascent',
+    category: 'portrait',
+    photographer: '박해진', handle: '@haejin.dive',
+    location: '다합 블루홀', date: '2026-06-03T17:45:00',
+    caption: '프리다이버의 마지막 발차기. 공기 한 모금 없이 내려가 빛으로 돌아오는 길.',
+    likes: 1560, periodLikes: 1500, liked: false,
+    scene: 'bubbles', ratio: 'portrait',
+    comments: [
+      { user: '@marin.l', text: 'Respect. 무호흡으로 이 깊이라니.', date: '2026-06-03T19:00:00' },
+    ],
+  },
+  {
+    id: 'f13',
+    title: '대왕쥐가오리의 그늘',
+    titleEn: 'Under the Wing',
+    category: 'marine',
+    photographer: 'Elena Strand', handle: '@elena.s',
+    location: '소코로', date: '2026-06-02T12:30:00',
+    caption: '날개폭 5m. 그 아래에 들어서면 잠시 바다의 하늘이 닫힌다.',
+    likes: 1335, periodLikes: 1280, liked: false,
+    scene: 'manta', ratio: 'square',
+    comments: [],
+  },
+  {
+    id: 'f14',
+    title: '해마의 균형',
+    titleEn: 'Equilibrium',
+    category: 'macro',
+    photographer: '정민서', handle: '@minseo.macro',
+    location: '렘베 해협', date: '2026-06-01T15:00:00',
+    caption: '꼬리로 산호를 붙든 피그미해마. 손톱보다 작은 몸으로 물살을 견딘다.',
+    likes: 1208, periodLikes: 1175, liked: false,
+    scene: 'macro', ratio: 'portrait',
+    comments: [],
+  },
+];

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison de Marée — Style Guide</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Noto+Serif+KR:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="./tokens.css">
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+    body { font-family: var(--mdm-font-sans); color: var(--mdm-ink); background: var(--mdm-sand); line-height: var(--mdm-leading-body); padding: var(--mdm-space-8) var(--mdm-gutter); }
+    .wrap { max-width: 1080px; margin: 0 auto; }
+    .sg-mast { font-family: var(--mdm-font-display); font-weight: 300; font-size: var(--mdm-text-display); letter-spacing: var(--mdm-track-wide); text-transform: uppercase; }
+    .sg-sub { color: var(--mdm-muted); margin-top: var(--mdm-space-2); }
+    h2 { font-family: var(--mdm-font-display); font-weight: 400; font-size: var(--mdm-text-h2); letter-spacing: var(--mdm-track-tight); margin: var(--mdm-space-8) 0 var(--mdm-space-4); padding-bottom: var(--mdm-space-2); border-bottom: 1px solid var(--mdm-line); }
+    .eyebrow { font-size: var(--mdm-text-micro); letter-spacing: var(--mdm-track-wide); text-transform: uppercase; color: var(--mdm-muted); }
+    .grid { display: grid; gap: var(--mdm-space-4); }
+    .swatches { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+    .sw { border: 1px solid var(--mdm-line); border-radius: var(--mdm-radius-md); overflow: hidden; background: var(--mdm-paper); }
+    .sw__chip { height: 76px; }
+    .sw__meta { padding: var(--mdm-space-3); font-size: var(--mdm-text-sm); }
+    .sw__meta code { color: var(--mdm-muted); font-size: var(--mdm-text-caption); }
+    .type-row { display: flex; align-items: baseline; gap: var(--mdm-space-5); padding: var(--mdm-space-3) 0; border-bottom: 1px solid var(--mdm-line-soft); }
+    .type-row code { color: var(--mdm-muted); font-size: var(--mdm-text-caption); min-width: 200px; }
+    .display { font-family: var(--mdm-font-display); font-weight: 300; letter-spacing: var(--mdm-track-tight); }
+    .serifkr { font-family: var(--mdm-font-serif-kr); }
+    .space-row { display: flex; align-items: center; gap: var(--mdm-space-4); margin-bottom: var(--mdm-space-2); }
+    .space-bar { height: 16px; background: var(--mdm-sea); border-radius: 2px; }
+    .btn { display: inline-flex; align-items: center; height: 48px; padding: 0 24px; font-size: var(--mdm-text-caption); letter-spacing: var(--mdm-track-wide); text-transform: uppercase; border-radius: var(--mdm-radius-md); }
+    .btn--p { background: var(--mdm-ink); color: var(--mdm-sand); }
+    .btn--g { border: 1px solid var(--mdm-line); }
+    .row { display: flex; gap: var(--mdm-space-4); flex-wrap: wrap; align-items: center; }
+    .cat { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: var(--mdm-space-3) 0; color: var(--mdm-muted); border-bottom: 1px solid transparent; }
+    .cat.on { color: var(--mdm-ink); border-color: var(--mdm-ink); }
+    .cat .en { font-size: var(--mdm-text-micro); letter-spacing: var(--mdm-track-wide); text-transform: uppercase; color: var(--mdm-faint); }
+    .note { background: var(--mdm-paper); border: 1px solid var(--mdm-line); border-radius: var(--mdm-radius-md); padding: var(--mdm-space-4); font-size: var(--mdm-text-sm); color: var(--mdm-ink-soft); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="eyebrow">Design System · Living Style Guide</p>
+      <h1 class="sg-mast">Maison de Marée</h1>
+      <p class="sg-sub">이 페이지는 <code>tokens.css</code>를 직접 import 합니다. 토큰을 바꾸면 여기 표시도 함께 바뀝니다.</p>
+    </header>
+
+    <h2>Color</h2>
+    <div class="grid swatches" id="swatches"></div>
+
+    <h2>Typography</h2>
+    <div class="type-row"><code>masthead · Cormorant 300</code><span class="display" style="font-size:var(--mdm-text-masthead);text-transform:uppercase;letter-spacing:var(--mdm-track-wide)">Marée</span></div>
+    <div class="type-row"><code>display · Cormorant</code><span class="display" style="font-size:var(--mdm-text-display)">Where Light Ends</span></div>
+    <div class="type-row"><code>h1 · Cormorant</code><span class="display" style="font-size:var(--mdm-text-h1)">수면의 마지막 빛</span></div>
+    <div class="type-row"><code>h3 · Noto Serif KR 500</code><span class="serifkr" style="font-size:var(--mdm-text-h3);font-weight:500">고래의 항로</span></div>
+    <div class="type-row"><code>body · Pretendard</code><span style="font-size:var(--mdm-text-body)">수심 18m. 빛이 닿는 마지막 층에서, 푸름은 검정에 가까워진다.</span></div>
+    <div class="type-row"><code>sm · Pretendard</code><span style="font-size:var(--mdm-text-sm);color:var(--mdm-muted)">서유나 · 제주 문섬</span></div>
+    <div class="type-row"><code>eyebrow · wide track</code><span class="eyebrow">Wide Angle</span></div>
+
+    <h2>Spacing (4px scale)</h2>
+    <div id="spaces"></div>
+
+    <h2>Buttons</h2>
+    <div class="row">
+      <span class="btn btn--p">글쓰기</span>
+      <span class="btn btn--g">취소</span>
+    </div>
+
+    <h2>Category Nav</h2>
+    <div class="row" style="gap:var(--mdm-space-7)">
+      <span class="cat on"><span>전체</span><span class="en">All</span></span>
+      <span class="cat"><span>인물</span><span class="en">Portrait</span></span>
+      <span class="cat"><span>와이드 앵글</span><span class="en">Wide Angle</span></span>
+      <span class="cat"><span>수중생태</span><span class="en">Marine Life</span></span>
+      <span class="cat"><span>매크로</span><span class="en">Macro</span></span>
+      <span class="cat"><span>기타</span><span class="en">Etc</span></span>
+    </div>
+
+    <h2>Usage</h2>
+    <p class="note">색·간격·타이포는 반드시 <code>--mdm-*</code> 토큰을 사용합니다. 새 컴포넌트는
+      <code>DESIGN_GUIDELINES.md</code>의 컴포넌트 표준을 따르고, 토큰 변경은 <code>tokens.css</code> →
+      <code>design-tokens.json</code> 순으로 동기화하세요.</p>
+  </div>
+
+  <script>
+    const colors = [
+      ['ink','--mdm-ink'],['ink-soft','--mdm-ink-soft'],['muted','--mdm-muted'],['faint','--mdm-faint'],
+      ['sand','--mdm-sand'],['sand-deep','--mdm-sand-deep'],['line','--mdm-line'],['paper','--mdm-paper'],
+      ['abyss','--mdm-abyss'],['sea','--mdm-sea'],['sea-deep','--mdm-sea-deep'],['foam','--mdm-foam'],
+      ['coral','--mdm-coral'],['coral-deep','--mdm-coral-deep'],['gold','--mdm-gold'],
+    ];
+    document.getElementById('swatches').innerHTML = colors.map(([n,v]) =>
+      `<div class="sw"><div class="sw__chip" style="background:var(${v})"></div>
+       <div class="sw__meta">${n}<br><code>${v}</code></div></div>`).join('');
+
+    const spaces = [['1','4px'],['2','8px'],['3','12px'],['4','16px'],['5','24px'],['6','32px'],['7','48px'],['8','64px'],['9','96px']];
+    document.getElementById('spaces').innerHTML = spaces.map(([n,px]) =>
+      `<div class="space-row"><code style="min-width:120px;color:var(--mdm-muted);font-size:var(--mdm-text-caption)">space-${n} · ${px}</code>
+       <div class="space-bar" style="width:${px}"></div></div>`).join('');
+  </script>
+</body>
+</html>

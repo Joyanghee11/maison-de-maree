@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAISON DE MARÉE · 메종드마레 — 바다, 그리고 그 아래의 기록</title>
+  <meta name="description" content="바다와 수중 사진 작가들의 작품을 모으는 갤러리. 우아한 패션 매거진의 시선으로 편집한 심해.">
+
+  <!-- Fonts: Cormorant(Display) · Noto Serif KR(KR serif) · Pretendard(sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Noto+Serif+KR:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+
+  <!-- 디자인 표준(단일 소스) → 애플리케이션 스타일 -->
+  <link rel="stylesheet" href="design/tokens.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <!-- ===================== TOP BAR (sticky) ===================== -->
+  <header class="mdm-topbar">
+    <div class="mdm-shell mdm-topbar__in">
+      <a class="mdm-topbar__mark" href="#top" aria-label="메종드마레 홈">Maison de Marée</a>
+      <label class="mdm-search">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m20 20-3.2-3.2" stroke="currentColor" stroke-width="1.6"/></svg>
+        <input id="mdm-search" type="search" placeholder="작품 · 작가 · 장소 검색" aria-label="작품 검색">
+      </label>
+      <div class="mdm-topbar__actions">
+        <button class="mdm-btn mdm-btn--primary mdm-btn--sm" data-compose-open>글쓰기</button>
+        <span class="mdm-avatar" aria-hidden="true"></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== HERO MASTHEAD ===================== -->
+  <section class="mdm-hero" id="top">
+    <div class="mdm-shell mdm-hero__in">
+      <h1 class="mdm-hero__title">Maison<br>de Marée</h1>
+      <span class="mdm-hero__ko">메종드마레 · 메종 드 마레</span>
+      <p class="mdm-hero__tag">Photographies Sous-Marines</p>
+      <div class="mdm-hero__rule"></div>
+    </div>
+  </section>
+
+  <!-- ===================== CATEGORY BAR (sticky) ===================== -->
+  <nav class="mdm-catbar" aria-label="카테고리">
+    <div class="mdm-shell">
+      <div class="mdm-cats" id="mdm-cats"><!-- JS --></div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ===================== RANKING ===================== -->
+    <section class="mdm-section mdm-section--alt">
+      <div class="mdm-shell" id="mdm-ranking"><!-- JS --></div>
+    </section>
+
+    <!-- ===================== FEED GRID ===================== -->
+    <section class="mdm-section">
+      <div class="mdm-shell">
+        <div class="mdm-grid-head">
+          <h2>Latest · 최신 작품</h2>
+          <span id="mdm-grid-count"></span>
+        </div>
+        <div class="mdm-grid" id="mdm-grid"><!-- JS --></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="mdm-footer">
+    <p class="mdm-footer__mark">Maison de Marée</p>
+    <p class="mdm-footer__sub">바다, 그리고 그 아래의 기록 — 수중 사진 작가들의 갤러리</p>
+    <p class="mdm-footer__sub" style="margin-top:var(--mdm-space-4)"><a href="brochure.html" style="color:var(--mdm-foam); border-bottom:1px solid currentColor; padding-bottom:2px; letter-spacing:var(--mdm-track)">PSA 프로젝트 브로셔 보기 →</a></p>
+    <p class="mdm-footer__fine">© 2026 Maison de Marée · Mockup · 인물 · 와이드 앵글 · 수중생태 · 매크로 · 기타</p>
+  </footer>
+
+  <!-- ===================== DETAIL MODAL ===================== -->
+  <div class="mdm-modal" id="mdm-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="작품 상세">
+    <div class="mdm-overlay" data-modal-overlay></div>
+    <div class="mdm-dialog">
+      <button class="mdm-modal__close" data-modal-close aria-label="닫기">✕</button>
+      <div data-modal-body><!-- JS --></div>
+    </div>
+  </div>
+
+  <!-- ===================== COMPOSE MODAL ===================== -->
+  <div class="mdm-compose" id="mdm-compose" aria-hidden="true" role="dialog" aria-modal="true" aria-label="새 작품 등록">
+    <div class="mdm-overlay" data-compose-overlay></div>
+    <div class="mdm-dialog">
+      <button class="mdm-compose__close" data-compose-close aria-label="닫기">✕</button>
+      <div class="mdm-compose__head">
+        <span class="mdm-eyebrow">New Work · 글쓰기</span>
+        <h2 class="mdm-compose__title">작품 등록</h2>
+      </div>
+      <form id="mdm-compose-form">
+        <div class="mdm-compose__preview">
+          <div data-c-preview><!-- JS art preview --></div>
+          <button class="mdm-btn mdm-btn--ghost mdm-btn--sm mdm-shuffle" type="button" data-c-shuffle>비주얼 새로 생성</button>
+        </div>
+        <div class="mdm-fields">
+          <div class="mdm-field">
+            <label for="mdm-c-title">제목</label>
+            <input id="mdm-c-title" name="title" maxlength="60" placeholder="예: 수면의 마지막 빛" autocomplete="off">
+          </div>
+          <div class="mdm-row2">
+            <div class="mdm-field">
+              <label for="mdm-c-cat">카테고리</label>
+              <select id="mdm-c-cat" name="cat">
+                <option value="portrait">인물</option>
+                <option value="wide">와이드 앵글</option>
+                <option value="marine" selected>수중생태</option>
+                <option value="macro">매크로</option>
+                <option value="etc">기타</option>
+              </select>
+            </div>
+            <div class="mdm-field">
+              <label for="mdm-c-ratio">비율</label>
+              <select id="mdm-c-ratio" name="ratio">
+                <option value="portrait">세로 (4:5)</option>
+                <option value="square">정방 (1:1)</option>
+                <option value="wide">가로 (3:2)</option>
+              </select>
+            </div>
+          </div>
+          <div class="mdm-field">
+            <label for="mdm-c-loc">촬영지</label>
+            <input id="mdm-c-loc" name="location" maxlength="40" placeholder="예: 제주 문섬" autocomplete="off">
+          </div>
+          <div class="mdm-field">
+            <label for="mdm-c-cap">캡션</label>
+            <textarea id="mdm-c-cap" name="caption" maxlength="400" placeholder="작품에 대한 짧은 글을 남겨보세요."></textarea>
+          </div>
+        </div>
+        <div class="mdm-compose__foot">
+          <button class="mdm-btn mdm-btn--ghost" type="button" data-compose-close>취소</button>
+          <button class="mdm-btn mdm-btn--primary" type="submit">갤러리에 등록</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================== TOAST ===================== -->
+  <div class="mdm-toast" id="mdm-toast" role="status" aria-live="polite"></div>
+
+  <!-- ===================== SCRIPTS ===================== -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/art.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
