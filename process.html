@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>PSA × IUA — 온라인 컨테스트·전시·경매 프로세스 상호 확인서</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="design/tokens.css">
+  <link rel="stylesheet" href="assets/css/process.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <header class="mdp-topbar">
+    <div class="mdp-shell mdp-topbar__in">
+      <span class="mdp-topbar__mark">PSA ⇄ IUA</span>
+      <span class="mdp-topbar__tag">프로세스 상호 확인서</span>
+      <nav class="mdp-topbar__actions">
+        <a class="mdp-btn" href="brochure.html">브로셔 →</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HEADER -->
+  <section class="mdp-header">
+    <div class="mdp-shell">
+      <div class="mdp-header__parties"><span>PSA</span><span class="mdp-header__swap">⇄</span><span>IUA</span></div>
+      <h1 class="mdp-header__title">온라인 컨테스트 · 수중예술사진전 · 경매<br>진행 프로세스</h1>
+      <p class="mdp-header__sub">2026년 8월 온라인 컨테스트부터 전시·경매까지, 양측의 역할·일정·비용을 단계별로 함께 확인합니다.</p>
+      <span class="mdp-disclaimer">협의용 정리본 — 법적 효력이 있는 계약서가 아니며, 세부 내용은 양측 합의로 변경될 수 있습니다.</span>
+    </div>
+  </section>
+
+  <!-- STATUS / PROGRESS -->
+  <div class="mdp-status">
+    <div class="mdp-shell mdp-status__in">
+      <span class="mdp-status__label">조항 상호 확인</span>
+      <span class="mdp-status__count" id="mdp-count"><b>0</b> / 6</span>
+      <div class="mdp-progress"><div class="mdp-progress__fill"></div></div>
+      <span class="mdp-status__label" id="mdp-allstatus">미확인</span>
+      <span class="mdp-status__actions">
+        <button class="mdp-btn" data-print>인쇄 / PDF</button>
+        <button class="mdp-btn" data-reset>확인 초기화</button>
+      </span>
+    </div>
+  </div>
+
+  <main class="mdp-shell">
+
+    <!-- ROLES -->
+    <section class="mdp-section" id="roles">
+      <div class="mdp-roles">
+        <div class="mdp-role mdp-role--psa"><span class="mdp-role__dot"></span><div><div class="mdp-role__name">PSA</div><div class="mdp-role__desc">컨테스트 운영·상금, 표구 제작비, 경매 매칭 지원</div></div></div>
+        <div class="mdp-role mdp-role--iua"><span class="mdp-role__dot"></span><div><div class="mdp-role__name">IUA</div><div class="mdp-role__desc">전시 주최·준비, 심사 기준·전문가 섭외, 낙찰금 배분 결정</div></div></div>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="mdp-section" id="timeline">
+      <div class="mdp-section__head"><p class="mdp-eyebrow">Timeline · 진행 일정</p><h2 class="mdp-section__title">8월 → 10월, 한눈에 보는 흐름</h2></div>
+      <div class="mdp-timeline">
+        <div class="mdp-tl" data-goto="c1"><div class="mdp-tl__dot"></div><div class="mdp-tl__date">8.1–8.31</div><div class="mdp-tl__name">온라인 컨테스트</div><div class="mdp-tl__owner"><span class="mdp-badge mdp-badge--psa">PSA</span></div></div>
+        <div class="mdp-tl" data-goto="c3"><div class="mdp-tl__dot"></div><div class="mdp-tl__date">~8월 말</div><div class="mdp-tl__name">전시작 선정·표구</div><div class="mdp-tl__owner"><span class="mdp-badge mdp-badge--psa">PSA</span> <span class="mdp-badge mdp-badge--iua">IUA</span></div></div>
+        <div class="mdp-tl" data-goto="c4"><div class="mdp-tl__dot"></div><div class="mdp-tl__date">9.1 –</div><div class="mdp-tl__name">전시 준비·장소</div><div class="mdp-tl__owner"><span class="mdp-badge mdp-badge--iua">IUA</span></div></div>
+        <div class="mdp-tl" data-goto="c5"><div class="mdp-tl__dot"></div><div class="mdp-tl__date">9.30–10월</div><div class="mdp-tl__name">전시·심사·시상</div><div class="mdp-tl__owner"><span class="mdp-badge mdp-badge--iua">IUA</span></div></div>
+        <div class="mdp-tl" data-goto="c6"><div class="mdp-tl__dot"></div><div class="mdp-tl__date">전시 후</div><div class="mdp-tl__name">경매·수익 배분</div><div class="mdp-tl__owner"><span class="mdp-badge mdp-badge--psa">PSA</span> <span class="mdp-badge mdp-badge--iua">IUA</span></div></div>
+      </div>
+    </section>
+
+    <!-- CLAUSES -->
+    <section class="mdp-section" id="clauses">
+      <div class="mdp-section__head"><p class="mdp-eyebrow">Agreement Points · 확인 조항</p><h2 class="mdp-section__title">조항별 상호 확인</h2></div>
+      <div class="mdp-clauses">
+
+        <!-- C1 -->
+        <article class="mdp-clause" data-clause="c1">
+          <div class="mdp-clause__top">
+            <span class="mdp-clause__no">01</span>
+            <h3 class="mdp-clause__title">온라인 수중사진 컨테스트 운영</h3>
+            <span class="mdp-clause__badges"><span class="mdp-badge mdp-badge--psa">PSA 주관</span></span>
+          </div>
+          <div class="mdp-clause__body">
+            <div class="mdp-points">
+              <div class="mdp-point"><b>divepsa.com</b> 플랫폼 내 커뮤니티를 통해 온라인 컨테스트를 진행한다.</div>
+              <div class="mdp-point">입상은 <b>정해진 기간 동안 가장 많은 하트(좋아요)</b>를 받은 작품으로 <b>1위–3위</b>를 선정한다.</div>
+              <div class="mdp-point">행사 및 상금 비용은 <b>전액 PSA 예산</b>으로 집행한다.</div>
+            </div>
+            <div class="mdp-chips">
+              <span class="mdp-chip">기간 <b>2026.08.01 – 08.31</b></span>
+              <span class="mdp-chip">플랫폼 <b>divepsa.com 커뮤니티</b></span>
+              <span class="mdp-chip">선정 <b>최다 하트 1–3위</b></span>
+            </div>
+          </div>
+          <div class="mdp-confirm">
+            <span class="mdp-confirm__hint">양측이 각각 확인하면 합의됨으로 표시됩니다</span>
+            <span class="mdp-agreedtag">✓ 합의됨</span>
+            <button class="mdp-check mdp-check--psa" data-confirm="c1" data-party="psa" aria-pressed="false"><span class="mdp-check__box"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>PSA 확인</button>
+            <button class="mdp-check mdp-check--iua" data-confirm="c1" data-party="iua" aria-pressed="false"><span class="mdp-check__box"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>IUA 확인</button>
+          </div>
+        </article>
+
+        <!-- C2 -->
+        <article class="mdp-clause" data-clause="c2">
+          <div class="mdp-clause__top">
+            <span class="mdp-clause__no">02</span>
+            <h3 class="mdp-clause__title">컨테스트 상금</h3>
+            <span class="mdp-clause__badges"><span class="mdp-badge mdp-badge--psa">PSA 부담</span></span>
+          </div>
+          <div class="mdp-clause__body">
+            <div class="mdp-points">
+              <div class="mdp-point">입상자는 순위별 상금을 받는다 <b>(제세공과금 제외)</b>.</div>
+            </div>
+            <div class="mdp-chips">
+              <span class="mdp-chip mdp-chip--money">1위 <b>500,000원</b></span>
+              <span class="mdp-chip mdp-chip--money">2위 <b>300,000원</b></span>
+              <span class="mdp-chip mdp-chip--money">3위 <b>200,000원</b></span>
+              <span class="mdp-chip">합계 <b>1,000,000원</b></span>
+            </div>
+          </div>
+          <div class="mdp-confirm">
+            <span class="mdp-confirm__hint">상금 규모 및 부담 주체 확인</span>
+            <span class="mdp-agreedtag">✓ 합의됨</span>
+            <button class="mdp-check mdp-check--psa" data-confirm="c2" data-party="psa" aria-pressed="false"><span class="mdp-check__box"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>PSA 확인</button>
+            <button class="mdp-check mdp-check--iua" data-confirm="c2" data-party="iua" aria-pressed="false"><span class="mdp-check__box"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>IUA 확인</button>
+          </div>
+        </article>
+
+        <!-- C3 -->
+        <article class="mdp-clause" data-clause="c3">
+          <div class="mdp-clause__top">
+            <span class="mdp-clause__no">03</span>
+            <h3 class="mdp-clause__title">전시 참여작 선정 & 표구 제작비 지원</h3>
+            <span class="mdp-clause__badges"><span class="mdp-badge mdp-badge--psa">PSA</span><span class="mdp-badge mdp-badge--iua">IUA</span></span>
+          </div>
+          <div class="mdp-clause__body">
+            <div class="mdp-points">
+              <div class="mdp-point">컨테스트 참여작 중 <b>1–10위</b> 작품은 IUA 주최 수중예술사진전에 참여할 기회를 가진다.</div>
+              <div class="mdp-point"><b>A1호 표구 제작비</b>를 PSA에서 지원한다.</div>
+            </div>
+            <div class="mdp-chips">
+              <span class="mdp-chip">대상 <b>컨테스트 1–10위</b></span>
+              <span class="mdp-chip">표구 <b>A1호</b></span>
+              <span class="mdp-chip">제작비 <b>PSA 지원</b></span>
+            </div>
+            <div class="mdp-branch">전시회 제목은 <b>현재 미정</b> — 아래 <a data-goto="open" href="#open">미확정 항목</a>에서 확정 시 기록합니다.</div>
+          </div>
+          <div class="mdp-confirm">
+            <span class="mdp-confirm__hint">선정 범위·표구 규격·지원 주체 확인</span>
+            <span class="mdp-agreedtag">✓ 합의됨</span>
+            <button class="mdp-check mdp-check--psa" data-confirm="c3" data-party="psa" aria-pressed="false"><span class="mdp-check__box"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>PSA 확인</button>
+            <button class="mdp-check mdp-check--iua" data-confirm="c3" data-party="iua" aria-pressed="false"><span class="mdp-check__box"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>IUA 확인</button>
+          </div>
+        </article>
+
+        <!-- C4 -->
+        <article class="mdp-clause" data-clause="c4">
+          <div class="mdp-clause__top">
+            <span class="mdp-clause__no">04</span>
+            <h3 class="mdp-clause__title">전시 준비 & 장소 확정</h3>
+            <span class="mdp-clause__badges"><span class="mdp-badge mdp-badge--iua">IUA 주관</span></span>
+          </div>
+          <div class="mdp-clause__body">
+            <div class="mdp-points">
+              <div class="mdp-point">IUA는 <b>9월 1일부터 전시회 당일까지</b> 수중예술사진전을 준비한다.</div>
+              <div class="mdp-point">전시회는 <b>9월 30일 – 10월 중</b> 개최한다.</div>
+            </div>
+            <div class="mdp-chips">
+              <span class="mdp-chip">준비 <b>9.1 – 전시 당일</b></span>
+              <span class="mdp-chip">개최 <b>9.30 – 10월 중</b></span>
+            </div>
+            <div class="mdp-branch"><b>장소 분기</b> — ① <b>딥스퀘어(Deep Square)</b>에 제안서를 보내 가능 여부·가능 일자를 확정한다. ② 불가할 경우 <b>다른 장소</b>에서 진행한다.</div>
+          </div>
+          <div class="mdp-confirm">
+            <span class="mdp-confirm__hint">준비 주체·일정·장소 절차 확인</span>
+            <span class="mdp-agreedtag">✓ 합의됨</span>
+            <button class="mdp-check mdp-check--psa" data-confirm="c4" data-party="psa" aria-pressed="false"><span class="mdp-check__box"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>PSA 확인</button>
+            <button class="mdp-check mdp-check--iua" data-confirm="c4" data-party="iua" aria-pressed="false"><span class="mdp-check__box"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>IUA 확인</button>
+          </div>
+        </article>
+
+        <!-- C5 -->
+        <article class="mdp-clause" data-clause="c5">
+          <div class="mdp-clause__top">
+            <span class="mdp-clause__no">05</span>
+            <h3 class="mdp-clause__title">인기투표 · 전문가 심사 · 시상</h3>
+            <span class="mdp-clause__badges"><span class="mdp-badge mdp-badge--iua">IUA 주관</span><span class="mdp-badge mdp-badge--psa">PSA 협조</span></span>
+          </div>
+          <div class="mdp-clause__body">
+            <div class="mdp-points">
+              <div class="mdp-point">전시회 <b>공식 사이트를 개설</b>한다 — IUA의 요청이 있을 경우 PSA가 개설한다.</div>
+              <div class="mdp-point">참여 작품의 <b>인기투표</b>를 실시한다.</div>
+              <div class="mdp-point"><b>전문가 심사 점수 + 인기투표</b>를 합산하여 입상자를 결정·시상한다.</div>
+              <div class="mdp-point"><b>심사 기준·전문가 섭외는 IUA</b>가 담당하며, PSA는 협조 요청 시 성실히 돕는다.</div>
+            </div>
+            <div class="mdp-chips">
+              <span class="mdp-chip">공식 사이트 <b>IUA 요청 시 PSA 개설</b></span>
+              <span class="mdp-chip">입상 <b>심사 + 인기투표 합산</b></span>
+              <span class="mdp-chip">심사 주관 <b>IUA</b></span>
+            </div>
+          </div>
+          <div class="mdp-confirm">
+            <span class="mdp-confirm__hint">사이트 개설 주체·심사 방식·협조 범위 확인</span>
+            <span class="mdp-agreedtag">✓ 합의됨</span>
+            <button class="mdp-check mdp-check--psa" data-confirm="c5" data-party="psa" aria-pressed="false"><span class="mdp-check__box"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>PSA 확인</button>
+            <button class="mdp-check mdp-check--iua" data-confirm="c5" data-party="iua" aria-pressed="false"><span class="mdp-check__box"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>IUA 확인</button>
+          </div>
+        </article>
+
+        <!-- C6 -->
+        <article class="mdp-clause" data-clause="c6">
+          <div class="mdp-clause__top">
+            <span class="mdp-clause__no">06</span>
+            <h3 class="mdp-clause__title">경매 판매 · 수익 배분 · 사회 환원</h3>
+            <span class="mdp-clause__badges"><span class="mdp-badge mdp-badge--psa">PSA 지원</span><span class="mdp-badge mdp-badge--iua">IUA 배분</span></span>
+          </div>
+          <div class="mdp-clause__body">
+            <div class="mdp-points">
+              <div class="mdp-point">입상자의 작품 등은 <b>온라인·오프라인 경매</b>를 통해 공정한 방법으로 판매한다.</div>
+              <div class="mdp-point">입상자 장려·문화 발전·판매 수익의 사회 환원을 위해, PSA는 <b>낙찰금액의 100%를 50만원 한도 내</b>에서 지원한다. <span style="color:var(--mdm-muted)">(예: 낙찰 50만원 → +50만원)</span></div>
+              <div class="mdp-point">낙찰금 중 <b>입상자 / 행사 운영비 / 후원금의 비율은 IUA가 결정</b>한다.</div>
+            </div>
+            <div class="mdp-chips">
+              <span class="mdp-chip mdp-chip--money">PSA 매칭 <b>낙찰액 100% · 한도 500,000원</b></span>
+              <span class="mdp-chip">배분 비율 <b>IUA 결정</b></span>
+            </div>
+          </div>
+          <div class="mdp-confirm">
+            <span class="mdp-confirm__hint">매칭 지원 한도·배분 결정 주체 확인</span>
+            <span class="mdp-agreedtag">✓ 합의됨</span>
+            <button class="mdp-check mdp-check--psa" data-confirm="c6" data-party="psa" aria-pressed="false"><span class="mdp-check__box"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>PSA 확인</button>
+            <button class="mdp-check mdp-check--iua" data-confirm="c6" data-party="iua" aria-pressed="false"><span class="mdp-check__box"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>IUA 확인</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CALCULATOR -->
+    <section class="mdp-section" id="calc">
+      <div class="mdp-section__head"><p class="mdp-eyebrow">Calculator · 경매 매칭 시뮬레이션</p><h2 class="mdp-section__title">낙찰금 + PSA 매칭 배분 계산기</h2></div>
+      <div class="mdp-calc" id="mdp-calc">
+        <div class="mdp-calc__grid">
+          <div>
+            <div class="mdp-field">
+              <label for="mdp-bid">낙찰금액 (원)</label>
+              <input id="mdp-bid" type="number" min="0" step="10000" value="500000" inputmode="numeric">
+            </div>
+            <p class="mdp-eyebrow" style="margin-bottom:var(--mdm-space-2)">배분 비율 (IUA 결정 · 예시값)</p>
+            <div class="mdp-ratios">
+              <div class="mdp-field"><label for="mdp-rA">입상자 %</label><input id="mdp-rA" type="number" min="0" max="100" value="60"></div>
+              <div class="mdp-field"><label for="mdp-rO">운영비 %</label><input id="mdp-rO" type="number" min="0" max="100" value="25"></div>
+              <div class="mdp-field"><label for="mdp-rD">후원금 %</label><input id="mdp-rD" type="number" min="0" max="100" value="15"></div>
+            </div>
+            <p class="mdp-warn" id="mdp-ratiowarn" style="display:none; font-size:var(--mdm-text-caption)">※ 비율 합계가 100%가 아닙니다.</p>
+          </div>
+          <div class="mdp-calc__out">
+            <div class="mdp-outrow mdp-outrow--match"><span>PSA 매칭 지원 (한도 50만)</span><b id="mdp-out-match">500,000원</b></div>
+            <div class="mdp-outrow mdp-outrow--total"><span>총 분배 재원 (낙찰 + 매칭)</span><b id="mdp-out-pool">1,000,000원</b></div>
+            <div class="mdp-outrow"><span>입상자</span><b id="mdp-out-artist">600,000원</b></div>
+            <div class="mdp-outrow"><span>행사 운영비</span><b id="mdp-out-ops">250,000원</b></div>
+            <div class="mdp-outrow"><span>후원금 (사회 환원)</span><b id="mdp-out-donation">150,000원</b></div>
+            <p class="mdp-warn" id="mdp-capnote" style="display:none; font-size:var(--mdm-text-caption); margin-top:var(--mdm-space-3)">※ 낙찰금액이 50만원을 초과하여 매칭은 한도 50만원으로 적용됩니다.</p>
+          </div>
+        </div>
+        <p class="mdp-calc__note">매칭 한도 50만원은 적은 내용 기준이며, 배분 비율은 IUA가 최종 결정합니다. 이 계산기는 협의용 시뮬레이션입니다.</p>
+      </div>
+    </section>
+
+    <!-- OPEN ITEMS -->
+    <section class="mdp-section" id="open">
+      <div class="mdp-section__head"><p class="mdp-eyebrow">Open Items · 미확정 항목</p><h2 class="mdp-section__title">확정 시 함께 기록</h2></div>
+      <div class="mdp-open">
+        <div class="mdp-openrow"><div class="mdp-openrow__q">전시회 제목<small>현재 미정</small></div><input data-record="title" placeholder="예: 제1회 수중예술사진전"></div>
+        <div class="mdp-openrow"><div class="mdp-openrow__q">전시 장소<small>딥스퀘어 제안 / 불가 시 대안</small></div><input data-record="venue" placeholder="예: 딥스퀘어 (확정 대기)"></div>
+        <div class="mdp-openrow"><div class="mdp-openrow__q">전시 일자<small>9.30 – 10월 중</small></div><input data-record="date" placeholder="예: 2026.10.10 – 10.16"></div>
+        <div class="mdp-openrow"><div class="mdp-openrow__q">심사 기준 · 전문가<small>IUA 담당</small></div><input data-record="judge" placeholder="확정 시 기록"></div>
+        <div class="mdp-openrow"><div class="mdp-openrow__q">낙찰금 배분 비율<small>IUA 결정 (입상자/운영비/후원금)</small></div><input data-record="ratio" placeholder="예: 60 / 25 / 15"></div>
+      </div>
+    </section>
+
+    <!-- SIGNATURES -->
+    <section class="mdp-section" id="sign">
+      <div class="mdp-section__head"><p class="mdp-eyebrow">Confirmation · 상호 확인</p><h2 class="mdp-section__title">양측 확인</h2></div>
+      <div class="mdp-signs">
+        <div class="mdp-sign mdp-sign--psa">
+          <p class="mdp-sign__role"><b>PSA</b> 담당</p>
+          <div class="mdp-sign__field"><label for="mdp-psa-name">담당자</label><input id="mdp-psa-name" data-sign="psaName" placeholder="이름 / 직함"></div>
+          <div class="mdp-sign__field"><label for="mdp-psa-date">확인일</label><input id="mdp-psa-date" data-sign="psaDate" placeholder="예: 2026.06.16"></div>
+        </div>
+        <div class="mdp-sign mdp-sign--iua">
+          <p class="mdp-sign__role"><b>IUA</b> 담당</p>
+          <div class="mdp-sign__field"><label for="mdp-iua-name">담당자</label><input id="mdp-iua-name" data-sign="iuaName" placeholder="이름 / 직함"></div>
+          <div class="mdp-sign__field"><label for="mdp-iua-date">확인일</label><input id="mdp-iua-date" data-sign="iuaDate" placeholder="예: 2026.06.16"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mdp-footer">
+    <p class="mdp-footer__mark">PSA ⇄ IUA</p>
+    <p class="mdp-footer__fine">온라인 컨테스트 · 수중예술사진전 · 경매 프로세스 상호 확인서 · 협의용 정리본 · 2026</p>
+  </footer>
+
+  <div class="mdp-toast" id="mdp-toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/process.js"></script>
+</body>
+</html>
